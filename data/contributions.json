@@ -1,21 +1,11 @@
 {
   "user": "melloxyz",
-  "fetchedAt": "2026-11-30T20:15:17.919Z",
+  "fetchedAt": "2026-12-02T04:29:37.472Z",
   "calendar": {
-    "totalContributions": 1282,
+    "totalContributions": 1297,
     "weeks": [
       {
         "contributionDays": [
-          {
-            "date": "2025-11-30",
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-12-01",
-            "contributionCount": 4,
-            "contributionLevel": "FIRST_QUARTILE"
-          },
           {
             "date": "2025-12-02",
             "contributionCount": 1,
@@ -2041,6 +2031,16 @@
           },
           {
             "date": "2026-11-30",
+            "contributionCount": 5,
+            "contributionLevel": "FIRST_QUARTILE"
+          },
+          {
+            "date": "2026-12-01",
+            "contributionCount": 14,
+            "contributionLevel": "FIRST_QUARTILE"
+          },
+          {
+            "date": "2026-12-02",
             "contributionCount": 0,
             "contributionLevel": "NONE"
           }
