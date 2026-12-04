@@ -1,16 +1,11 @@
 {
   "user": "melloxyz",
-  "fetchedAt": "2026-12-03T09:02:57.566Z",
+  "fetchedAt": "2026-12-04T15:57:57.695Z",
   "calendar": {
-    "totalContributions": 1332,
+    "totalContributions": 1468,
     "weeks": [
       {
         "contributionDays": [
-          {
-            "date": "2025-12-03",
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
           {
             "date": "2025-12-04",
             "contributionCount": 0,
@@ -823,7 +818,7 @@
           {
             "date": "2026-04-28",
             "contributionCount": 27,
-            "contributionLevel": "SECOND_QUARTILE"
+            "contributionLevel": "FIRST_QUARTILE"
           },
           {
             "date": "2026-04-29",
@@ -1067,7 +1062,7 @@
           {
             "date": "2026-06-11",
             "contributionCount": 24,
-            "contributionLevel": "SECOND_QUARTILE"
+            "contributionLevel": "FIRST_QUARTILE"
           },
           {
             "date": "2026-06-12",
@@ -1847,7 +1842,7 @@
           {
             "date": "2026-10-29",
             "contributionCount": 24,
-            "contributionLevel": "SECOND_QUARTILE"
+            "contributionLevel": "FIRST_QUARTILE"
           },
           {
             "date": "2026-10-30",
@@ -1891,7 +1886,7 @@
           {
             "date": "2026-11-06",
             "contributionCount": 25,
-            "contributionLevel": "SECOND_QUARTILE"
+            "contributionLevel": "FIRST_QUARTILE"
           },
           {
             "date": "2026-11-07",
@@ -1925,12 +1920,12 @@
           {
             "date": "2026-11-12",
             "contributionCount": 27,
-            "contributionLevel": "SECOND_QUARTILE"
+            "contributionLevel": "FIRST_QUARTILE"
           },
           {
             "date": "2026-11-13",
             "contributionCount": 28,
-            "contributionLevel": "SECOND_QUARTILE"
+            "contributionLevel": "FIRST_QUARTILE"
           },
           {
             "date": "2026-11-14",
@@ -2036,13 +2031,18 @@
           },
           {
             "date": "2026-12-02",
-            "contributionCount": 34,
+            "contributionCount": 37,
             "contributionLevel": "SECOND_QUARTILE"
           },
           {
             "date": "2026-12-03",
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
+            "contributionCount": 113,
+            "contributionLevel": "FOURTH_QUARTILE"
+          },
+          {
+            "date": "2026-12-04",
+            "contributionCount": 20,
+            "contributionLevel": "FIRST_QUARTILE"
           }
         ]
       }
