@@ -1,1 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" role="img" width="1060" height="224" viewBox="0 0 1060 224"><title>Mello. Building useful things. Learning in public. Programming, AI, and open source. Developer from Brazil.</title><rect width="1060" height="224" fill="#FFFFFF"/><style>@keyframes reveal{from{opacity:0}to{opacity:1}}.intro{animation:reveal .8s ease-out both}@media(prefers-reduced-motion:reduce){.intro{animation:none}}</style><g class="intro"><text x="0" y="94" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="88" fill="#182237" font-weight="650" letter-spacing="-5">Mello.</text><text x="1058" y="86" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" fill="#53647B" text-anchor="end">Developer from Brazil</text><text x="2" y="147" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="26" fill="#182237" letter-spacing="-.5">Building useful things. Learning in public.</text><text x="2" y="182" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="17" fill="#53647B" >Programming, AI, and open source.</text></g><path d="M2 219H1058" stroke="#D8DFEB"/><path d="M2 219H94" stroke="#185AE8" stroke-width="3"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Mello. Software developer building open-source tools, developer tooling and idle-game software.">
+  <defs>
+    <radialGradient id="glow" cx="0.82" cy="0" r="0.75">
+      <stop offset="0" stop-color="#1B1C1E" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#1B1C1E" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect x="6" y="6" width="1188" height="408" rx="20"/></clipPath>
+  </defs>
+  <style>.fade{animation:fade .7s ease-out both}@keyframes fade{from{opacity:0}to{opacity:1}}@media (prefers-reduced-motion: reduce){.fade{animation:none}}</style>
+  <rect x="6" y="6" width="1188" height="408" rx="20" fill="#FBFBFB" stroke="#E6E7EB" stroke-width="1.5"/>
+  <rect x="6" y="6" width="1188" height="408" fill="url(#glow)" clip-path="url(#frame)"/>
+
+  <g class="fade">
+  <!-- top row -->
+  <g transform="translate(56,44) scale(0.917)" fill="none" stroke="#6B6F76" stroke-width="2.18" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" x2="20" y1="19" y2="19"/></g>
+  <text x="90" y="61" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" letter-spacing="3.5" fill="#6B6F76">SOFTWARE DEVELOPER</text>
+  <text x="1144" y="61" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16" fill="#9A9EA6" text-anchor="end">@melloxyz</text>
+  <line x1="56" y1="88" x2="1144" y2="88" stroke="#E6E7EB" stroke-width="1.5"/>
+
+  <!-- name -->
+  <text x="54" y="176" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="-1.5" fill="#1B1C1E">Mello</text>
+  <text x="58" y="220" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#6B6F76">Building open-source tools, developer tooling</text>
+  <text x="58" y="254" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" fill="#6B6F76">and idle-game software.</text>
+
+  <!-- stack chips -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500">
+    <rect x="56" y="292" width="158" height="38" rx="19" fill="#F4F5F6" stroke="#E6E7EB"/>
+    <circle cx="80" cy="311" r="5" fill="#1B1C1E"/>
+    <text x="96" y="318" fill="#1B1C1E">TypeScript</text>
+    <rect x="228" y="292" width="124" height="38" rx="19" fill="#F4F5F6" stroke="#E6E7EB"/>
+    <circle cx="252" cy="311" r="5" fill="#6B6F76"/>
+    <text x="268" y="318" fill="#1B1C1E">Python</text>
+    <rect x="366" y="292" width="112" height="38" rx="19" fill="#F4F5F6" stroke="#E6E7EB"/>
+    <circle cx="390" cy="311" r="5" fill="#1B1C1E" opacity="0.7"/>
+    <text x="406" y="318" fill="#1B1C1E">React</text>
+    <rect x="492" y="292" width="144" height="38" rx="19" fill="#F4F5F6" stroke="#E6E7EB"/>
+    <circle cx="516" cy="311" r="5" fill="#6B6F76" opacity="0.8"/>
+    <text x="532" y="318" fill="#1B1C1E">Cloudflare</text>
+  </g>
+
+  <!-- footer: lucide icons + location -->
+  <g transform="translate(56,356) scale(0.833)" fill="none" stroke="#9A9EA6" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="6" y1="3" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 0 1-9 9"/></g>
+  <g transform="translate(92,356) scale(0.833)" fill="none" stroke="#9A9EA6" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v2M15 2v2M9 20v2M15 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/></g>
+  <g transform="translate(128,356) scale(0.833)" fill="none" stroke="#9A9EA6" stroke-width="2.40" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></g>
+  <text x="164" y="372" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#9A9EA6">Cachoeirinha, RS · Brazil</text>
+
+  
+  <rect x="862" y="104" width="282" height="238" rx="12" fill="#FFFFFF" stroke="#E6E7EB" stroke-width="1.5"/>
+  <line x1="862" y1="142" x2="1144" y2="142" stroke="#E6E7EB" stroke-width="1.5"/>
+  <circle cx="884" cy="123" r="5" fill="#9A9EA6"/>
+  <circle cx="904" cy="123" r="5" fill="#9A9EA6" opacity="0.65"/>
+  <circle cx="924" cy="123" r="5" fill="#9A9EA6" opacity="0.4"/>
+  <text x="946" y="129" font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="15" fill="#6B6F76">mello.ts</text>
+  <g font-family="'JetBrains Mono', 'Cascadia Code', Consolas, monospace" font-size="16.5">
+    <text x="890" y="182"><tspan fill="#9A9EA6">const</tspan><tspan fill="#1B1C1E"> mello</tspan><tspan fill="#6B6F76"> = {</tspan></text>
+    <text x="914" y="212"><tspan fill="#6B6F76">focus:</tspan><tspan fill="#555A61"> [</tspan></text>
+    <text x="938" y="242" fill="#555A61">"open source",</text>
+    <text x="938" y="272" fill="#555A61">"idle games",</text>
+    <text x="938" y="302" fill="#555A61">"dev tools"</text>
+    <text x="914" y="332" fill="#6B6F76">] };</text>
+  </g>
+  </g>
+</svg>
